@@ -179,6 +179,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0101-symmetric-tree) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Geometry
 |  |
@@ -198,4 +199,16 @@
 | [0020-valid-parentheses](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0020-valid-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0101-symmetric-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0101-symmetric-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
