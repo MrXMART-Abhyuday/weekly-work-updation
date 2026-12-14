@@ -53,10 +53,12 @@
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4087-maximum-substrings-with-distinct-start) |
 | [4177-reverse-string-prefix](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4177-reverse-string-prefix) |
+| [4264-first-matching-character-from-both-ends](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4264-first-matching-character-from-both-ends) |
 ## Two Pointers
 |  |
 | ------- |
 | [4177-reverse-string-prefix](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4177-reverse-string-prefix) |
+| [4264-first-matching-character-from-both-ends](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4264-first-matching-character-from-both-ends) |
 ## Counting
 |  |
 | ------- |
