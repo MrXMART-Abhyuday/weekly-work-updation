@@ -6,6 +6,7 @@
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0074-search-a-2d-matrix) |
 | [0496-next-greater-element-i](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0496-next-greater-element-i) |
+| [1210-mean-of-array-after-removing-some-elements](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1210-mean-of-array-after-removing-some-elements) |
 | [1487-cinema-seat-allocation](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1487-cinema-seat-allocation) |
 | [1685-stone-game-v](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1685-stone-game-v) |
 | [2002-stone-game-viii](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2002-stone-game-viii) |
@@ -212,4 +213,8 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0101-symmetric-tree) |
+## Sorting
+|  |
+| ------- |
+| [1210-mean-of-array-after-removing-some-elements](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1210-mean-of-array-after-removing-some-elements) |
 <!---LeetCode Topics End-->
