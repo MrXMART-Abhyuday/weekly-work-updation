@@ -46,6 +46,7 @@
 | [0020-valid-parentheses](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0020-valid-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1954-replace-all-digits-with-characters](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1954-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2039-sum-game) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3811-reverse-degree-of-a-string](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3811-reverse-degree-of-a-string) |
