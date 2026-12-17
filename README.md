@@ -19,6 +19,7 @@
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [4033-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4033-longest-subsequence-with-non-zero-bitwise-xor) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -162,6 +163,7 @@
 | [2083-three-divisors](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2083-three-divisors) |
 | [3799-unique-3-digit-even-numbers](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3799-unique-3-digit-even-numbers) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Prime Factorization
 |  |
 | ------- |
