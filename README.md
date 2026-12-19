@@ -10,6 +10,7 @@
 | [1487-cinema-seat-allocation](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1487-cinema-seat-allocation) |
 | [1685-stone-game-v](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1685-stone-game-v) |
 | [2002-stone-game-viii](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2002-stone-game-viii) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2156-stone-game-ix](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2156-stone-game-ix) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
@@ -50,6 +51,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1954-replace-all-digits-with-characters](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/1954-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2039-sum-game) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3811-reverse-degree-of-a-string](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3811-reverse-degree-of-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -60,6 +62,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [4177-reverse-string-prefix](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4177-reverse-string-prefix) |
 | [4264-first-matching-character-from-both-ends](https://github.com/MrXMART-Abhyuday/weekly-work-updation/tree/master/4264-first-matching-character-from-both-ends) |
 ## Counting
